@@ -1,6 +1,6 @@
 class Employee:
 
-    def _init_(self, employee_id, name, salary):
+    def __init__(self, employee_id, name, salary):
         self.employee_id = employee_id
         self.name = name
         self.salary = salary
