@@ -16,7 +16,7 @@ class Employee:
         return self.salary * 12
 
 
-if _name_ == "__main__":
+if __name__ == "__main__":
 
     employee = Employee(101, "Arun", 25000)
 
